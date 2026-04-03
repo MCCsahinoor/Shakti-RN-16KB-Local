@@ -1,0 +1,25 @@
+{
+    "editor.formatOnSave": true,
+    "cSpell.words": [
+        "Codevalue",
+        "Colourant",
+        "Esambandh",
+        "IAMC",
+        "IDHTML",
+        "Linkedinterface",
+        "OTPUC",
+        "Painterlifting",
+        "Pntr",
+        "Psearch",
+        "Pvalidate",
+        "Schm",
+        "statuscontainer",
+        "Unserviced"
+    ],
+    "workbench.colorCustomizations": {
+        "activityBar.background": "#24407F",
+        "titleBar.activeBackground": "#24407F",
+        "titleBar.activeForeground": "#FFFBFD"
+    },
+    
+}
