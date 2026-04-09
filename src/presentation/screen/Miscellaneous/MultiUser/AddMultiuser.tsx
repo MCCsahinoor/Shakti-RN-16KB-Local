@@ -109,7 +109,7 @@ const AddMultiUser: React.FC<AddMultiUserProps> = ({ navigation, route }) => {
                 onSkip: () => {
                     dispatch(hideAlert());
                 },
-            }),
+            }) as any,
         );
     };
 

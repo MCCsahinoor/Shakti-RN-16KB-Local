@@ -219,7 +219,7 @@ const InvoiceConfiguration = ({ navigation }: { navigation: any }) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

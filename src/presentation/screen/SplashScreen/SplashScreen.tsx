@@ -145,7 +145,7 @@ const SplashScreen: React.FC = ({ navigation }: any) => {
                 onConfirm: () => {
                   exitApp();
                 },
-              }),
+              }) as any,
             );
             break;
           case 'approved':

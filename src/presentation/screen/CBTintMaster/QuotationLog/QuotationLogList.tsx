@@ -123,7 +123,7 @@ const QuotationLogList: React.FC = ({navigation}: any) => {
                 onSkip: () => {
                   dispatch(hideAlert());
                 },
-              }),
+              }) as any,
             );
           } else {
             handleSearch();

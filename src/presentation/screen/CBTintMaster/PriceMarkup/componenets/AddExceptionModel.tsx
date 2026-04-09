@@ -251,7 +251,7 @@ const AddExceptionModel: React.FC<CBTintConfigProps> = ({
             onSkip: () => {
               dispatch(hideAlert());
             },
-          }),
+          }) as any,
         );
       } else {
         CommonToastModel('error', 'Margin is required', 3000);

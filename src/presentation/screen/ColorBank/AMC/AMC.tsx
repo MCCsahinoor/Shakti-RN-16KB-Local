@@ -230,7 +230,7 @@ const AMC = ({navigation}: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

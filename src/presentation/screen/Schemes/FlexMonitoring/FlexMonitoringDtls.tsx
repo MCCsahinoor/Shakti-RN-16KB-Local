@@ -106,7 +106,7 @@ const FlexMonitoringDtls = ({ navigation, route }: any) => {
                     }
                 },
                 onSkip: () => dispatch(hideAlert()),
-            })
+            }) as any,
         );
     };
 

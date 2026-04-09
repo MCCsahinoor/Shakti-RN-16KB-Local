@@ -240,7 +240,7 @@ const SakshamUnservicedInvoiceEntry = ({
             onSkip: () => {
               dispatch(hideAlert());
             },
-          }),
+          }) as any,
         );
         return;
       }

@@ -144,7 +144,7 @@ const AddComplaint = ({ navigation, route }: { navigation: any; route: any }) =>
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

@@ -52,7 +52,7 @@ const BookingTripDetails: React.FC<BookingTripDetailsProps> = ({ tripDetailsData
             onSkip: () => {
               dispatch(hideAlert());
             },
-          }),
+          }) as any,
         );
       }
     } catch (error) {

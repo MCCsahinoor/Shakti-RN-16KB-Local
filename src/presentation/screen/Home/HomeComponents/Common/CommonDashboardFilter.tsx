@@ -337,7 +337,7 @@ const CommonDashboardFilter: React.FC<CommonDashboardFilterProps> = ({
             getRetailerList(),
           ]);
           setIsLoading(false);
-          const current = store.getState().filter.dashboardSearch;
+          const current = (store().getState() as RootState).filter.dashboardSearch;
           const updates: Partial<IDashboardSearchFilter> = {};
           if (!current?.selectedType && typeList.length > 0) {
             updates.selectedType = typeList[0];

@@ -102,7 +102,7 @@ const IdeaApproveReject: React.FC<IdeaApproveRejectProps> = ({
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

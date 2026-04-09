@@ -77,7 +77,7 @@ const PainterAcceptList: React.FC<PainterApprovedProps> = ({
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

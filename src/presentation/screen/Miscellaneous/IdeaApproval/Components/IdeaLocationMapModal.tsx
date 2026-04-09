@@ -1,16 +1,20 @@
 import React, {useEffect, useRef, useState} from 'react';
 import {View, StyleSheet, Text} from 'react-native';
-import MapplsGL from 'mappls-map-react-native';
+// import MapplsGL from 'mappls-map-react-native';
 import CustomFullPageModal from '../../../../components/CustomFullPageModal';
 import {Colors, Fonts} from '../../../../theme/theme';
 import LocationMarker from '../../../PositionRegistrationWithMap/pointer';
-import {mapplsKey} from '../../../../../infrastructure/adopter/BaseUrl/BaseUrl';
-
+// import {mapplsKey} from '../../../../../infrastructure/adopter/BaseUrl/BaseUrl';
+import {
+  MapView,
+  Camera,
+  PointAnnotation,
+} from 'mappls-map-react-native';
 // Initialize Map My India SDK
-MapplsGL.setMapSDKKey(mapplsKey.MapSDKKey);
-MapplsGL.setRestAPIKey(mapplsKey.RestAPIKey);
-MapplsGL.setAtlasClientId(mapplsKey.ClientId);
-MapplsGL.setAtlasClientSecret(mapplsKey.ClientSecret);
+// MapplsGL.setMapSDKKey(mapplsKey.MapSDKKey);
+// MapplsGL.setRestAPIKey(mapplsKey.RestAPIKey);
+// MapplsGL.setAtlasClientId(mapplsKey.ClientId);
+// MapplsGL.setAtlasClientSecret(mapplsKey.ClientSecret);
 
 interface IdeaLocationMapModalProps {
   visible: boolean;
@@ -66,7 +70,7 @@ const IdeaLocationMapModal: React.FC<IdeaLocationMapModalProps> = ({
       headerIconFamily="MaterialCommunityIcons"
       headerIconName="map-marker-radius">
       <View style={styles.container}>
-        <MapplsGL.MapView
+        <MapView
           key={`map-${mapKey}`}
           ref={mapRef}
           style={styles.map}
@@ -80,20 +84,20 @@ const IdeaLocationMapModal: React.FC<IdeaLocationMapModalProps> = ({
           scrollEnabled={true}
           pitchEnabled={true}
           rotateEnabled={true}>
-          <MapplsGL.Camera
+          <Camera
             zoomLevel={hasValidCoordinates ? 16 : 12}
             centerCoordinate={[lng, lat]}
             animationDuration={1000}
           />
 
           {hasValidCoordinates && (
-            <MapplsGL.PointAnnotation
+            <PointAnnotation
               id="site-location"
               coordinate={[lng, lat]}>
               <LocationMarker size={40} color={Colors.color_dark_red} />
-            </MapplsGL.PointAnnotation>
+            </PointAnnotation>
           )}
-        </MapplsGL.MapView>
+        </MapView>
 
         {/* Location Info Overlay */}
         {/* <View style={styles.infoCard}>
@@ -124,7 +128,7 @@ const IdeaLocationMapModal: React.FC<IdeaLocationMapModalProps> = ({
           )}
         </View> */}
       </View>
-    </CustomFullPageModal>
+    </CustomFullPageModal> 
   );
 };
 

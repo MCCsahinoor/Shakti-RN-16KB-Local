@@ -184,7 +184,7 @@ const ContractorApproval = ({ navigation, route }: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

@@ -231,7 +231,7 @@ const SakshamInvoiceEntry = ({navigation, route}: SakshamInvoiceEntryProps) => {
             onSkip: () => {
               dispatch(hideAlert());
             },
-          }),
+          }) as any,
         );
         return;
       }

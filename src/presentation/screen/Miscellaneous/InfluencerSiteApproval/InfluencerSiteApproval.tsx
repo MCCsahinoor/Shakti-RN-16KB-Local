@@ -183,7 +183,7 @@ const InfluencerSiteApproval = ({ navigation }: { navigation: any }) => {
           onSkip: () => {
             dispatch(hideAlert());
           },
-        }),
+        }) as any,
       );
     }
   };
@@ -214,7 +214,7 @@ const InfluencerSiteApproval = ({ navigation }: { navigation: any }) => {
           onSkip: () => {
             dispatch(hideAlert());
           },
-        }),
+        }) as any,
       );
     }
     setRemarks('');

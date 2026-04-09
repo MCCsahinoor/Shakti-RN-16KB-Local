@@ -52,7 +52,7 @@ function CashWSHeader({ navigation }: any) {
                 onSkip: () => {
                     dispatch(hideAlert());
                 },
-            }),
+            }) as any,
         );
     };
 

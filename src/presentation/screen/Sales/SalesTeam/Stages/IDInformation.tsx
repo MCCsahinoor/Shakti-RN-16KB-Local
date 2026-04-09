@@ -370,7 +370,7 @@ const IDInformation: React.FC<any> = ({ idProofData }: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
   const onFinalSubmit = () => {
@@ -438,7 +438,7 @@ const IDInformation: React.FC<any> = ({ idProofData }: any) => {
       if (isvalidUser && salesTeamDetailsFormData.NoOfRecord > 0) {
         const sucessesMessage = salesTeamDetailsFormData?.Msg;
         CommonToastModel('success', sucessesMessage, 3000);
-        await new Promise(resolve => setTimeout(resolve, 3000));
+        await new Promise((resolve: any) => setTimeout(resolve, 3000));
 
         navigation.navigate('DrawerStack', {
           screen: COMMON_APP_ROUTE_NAME.SalesTeamList,

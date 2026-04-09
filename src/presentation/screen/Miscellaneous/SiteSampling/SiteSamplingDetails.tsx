@@ -134,7 +134,7 @@ const SiteSamplingDetails: React.FC<SiteSamplingDetailsProps> = ({ navigation, r
                     onSkip: () => {
                         siteConfirmation('N', data);
                     }
-                }),
+                }) as any,
             );
         } catch (error) {
 

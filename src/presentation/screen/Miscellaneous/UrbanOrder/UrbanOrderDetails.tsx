@@ -143,7 +143,7 @@ const UrbanOrderDetails = ({navigation, route}: any) => {
           onConfirm: () => {
             submitAcceptReject(actionFlag, reason);
           },
-        }),
+        }) as any,
       );
     }
   };

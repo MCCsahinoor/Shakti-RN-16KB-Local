@@ -192,7 +192,7 @@ const PainterProfileCard = ({
               onSkip: () => {
                 dispatch(hideAlert());
               },
-            }),
+            }) as any,
           );
         } else {
           if (res.UsedToken == 1) {

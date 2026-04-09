@@ -161,7 +161,7 @@ const ShopMeetDetails = ({ route, navigation }: any) => {
         onSkip: () => {
           handleAcknowledgePainter(painter, 'N');
         },
-      }),
+      }) as any,
     );
   };
 

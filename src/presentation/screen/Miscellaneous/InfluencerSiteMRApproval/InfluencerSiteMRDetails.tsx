@@ -256,7 +256,7 @@ const InfluencerSiteMRDetails = ({
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

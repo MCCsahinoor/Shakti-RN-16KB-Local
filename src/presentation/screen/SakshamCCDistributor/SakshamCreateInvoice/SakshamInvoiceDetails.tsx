@@ -254,7 +254,7 @@ const SakshamInvoiceDetails = ({
           onSkip: () => {
             dispatch(hideAlert());
           },
-        }),
+        }) as any,
       );
     } else {
       dispatch(
@@ -273,7 +273,7 @@ const SakshamInvoiceDetails = ({
           onSkip: () => {
             dispatch(hideAlert());
           },
-        }),
+        }) as any,
       );
     }
   };

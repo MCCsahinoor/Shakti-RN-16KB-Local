@@ -176,7 +176,7 @@ const DisplayContent = ({ navigation }: any) => {
                 onSkip: () => {
                     dispatch(hideAlert());
                 },
-            })
+            }) as any,
         );
     };
 

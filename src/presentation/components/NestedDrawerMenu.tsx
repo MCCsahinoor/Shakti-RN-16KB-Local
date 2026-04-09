@@ -113,7 +113,7 @@ const NestedDrawerMenu = ({ navigation }: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

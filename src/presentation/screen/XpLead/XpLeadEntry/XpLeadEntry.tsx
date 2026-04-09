@@ -145,7 +145,7 @@ const XpLeadEntry = ({navigation}: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
   const submitXpLeadDetailsAPI = async (jsonstr: any) => {

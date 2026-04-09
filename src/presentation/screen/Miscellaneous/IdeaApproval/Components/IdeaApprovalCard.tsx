@@ -57,7 +57,7 @@ const IdeaApprovalCard: React.FC<IdeaApprovalCardProps> = ({
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

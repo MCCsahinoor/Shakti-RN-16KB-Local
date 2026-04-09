@@ -149,7 +149,7 @@ const QuickLinks: React.FC<any> = ({ navigation, userDetailsData, payUOnboarding
               onSkip: () => {
                 dispatch(hideAlert());
               },
-            }),
+            }) as any,
           );
         }
       }

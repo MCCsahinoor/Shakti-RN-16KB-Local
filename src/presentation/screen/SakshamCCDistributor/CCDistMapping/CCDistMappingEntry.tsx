@@ -245,7 +245,7 @@ const CCDistMappingEntry = ({navigation, route}: CCDistMappingEntryProps) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

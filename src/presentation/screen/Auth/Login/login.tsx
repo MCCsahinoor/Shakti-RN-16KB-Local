@@ -17,8 +17,7 @@ import {CommonToastModel} from '../../../utils/ToastMessageModel';
 import {AuthRepository} from '../../../../infrastructure/repositories/AuthRepository/AuthRepository';
 import {ValidateUserLoginUseCase} from '../../../../domain/useCases/auth/ValidateUserLoginUseCase';
 import {DeviceInformation} from '../../../../infrastructure/repositories/deviceInfo/DeviceInfo';
-import {GetStoredDeviceInfoUseCase} from '../../../../domain/useCases/DeviceInfo/GetStoredDeviceInfoUseCase';
-import {DeviceInfo} from '../../../../domain/repositories/IDeviceInfoRepository';
+import { GetStoredDeviceInfoUseCase } from '../../../../domain/useCases/DeviceInfo/GetStoredDeviceInfoUseCase';
 import {StoreUserTokenUseCase} from '../../../../domain/useCases/auth/userTokenStore/StoreUserToken.useCase';
 import {SetUserDetailsUseCase} from '../../../../domain/useCases/auth/userDetailsStore/SetUserDetails.UseCase';
 import {I_User_Details_Store} from '../../../../domain/repositories/IAuthRepository';
@@ -40,6 +39,7 @@ import {SafeAreaView} from 'react-native-safe-area-context';
 import {KeyboardAwareScrollView} from 'react-native-keyboard-aware-scroll-view';
 import LinearGradient from 'react-native-linear-gradient';
 import ShapedParticleSystem from '../../../components/ParticleAnimation/ShapedParticleSystem';
+import { DeviceInfo } from '../../../../domain/repositories/IdeviceInfoRepository';
 
 const {width, height} = Dimensions.get('window');
 
@@ -266,7 +266,7 @@ const UserLogin: React.FC<LoginProps> = ({route, navigation}) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   }, [dispatch]);
 
@@ -287,7 +287,7 @@ const UserLogin: React.FC<LoginProps> = ({route, navigation}) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   }, [dispatch]);
 

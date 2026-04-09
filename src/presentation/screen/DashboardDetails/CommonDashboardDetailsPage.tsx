@@ -67,9 +67,9 @@ const CommonDashboardDetailsPage = ({ navigation, route }: any) => {
   }, [navigation, dispatch]);
 
   const getDashboardSalesTrxList = async (pageNumber: number) => {
+    const currentState = store().getState() as RootState;
     const filter =
-      store.getState().filter.dashboardSearch ??
-      getInitialDashboardSearchFilter();
+      currentState.filter.dashboardSearch ?? getInitialDashboardSearchFilter();
     try {
       setIsPaginationLoading(true);
       const userDetails = await getUserDetailsUseCase.execute();

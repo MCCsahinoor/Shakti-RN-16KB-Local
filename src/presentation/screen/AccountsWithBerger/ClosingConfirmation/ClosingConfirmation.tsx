@@ -204,7 +204,7 @@ const ClosingConfirmation = ({navigation}: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 
@@ -337,7 +337,7 @@ const ClosingConfirmation = ({navigation}: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

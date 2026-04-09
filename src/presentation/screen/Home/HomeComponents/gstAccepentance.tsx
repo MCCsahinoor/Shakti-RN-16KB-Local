@@ -79,7 +79,7 @@ const GstAcceptance: React.FC<GstAcceptanceProps> = ({ gstData, userDetailsData,
                 onSkip: () => {
                     dispatch(hideAlert());
                 },
-            }),
+            }) as any,
         );
     }
 

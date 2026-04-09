@@ -78,7 +78,7 @@ const PainterRejectList: React.FC<PainterRejectedProps> = ({
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 
@@ -90,7 +90,7 @@ const PainterRejectList: React.FC<PainterRejectedProps> = ({
         painterCode: data.PainterCode,
         approvedYN: action,
       };
-      const response: any = await contractorApprovalUseCase.execute(payload);
+      const response: any = await contractorApprovalUseCase.execute(payload as any);
       if (response.ValidUserYN === 'Y' && response.NoOfRecord > 0) {
         CommonToastModel('success', response.Msg, 3000);
         await refetch();

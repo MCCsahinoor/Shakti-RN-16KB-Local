@@ -239,7 +239,7 @@ const SakshamOrderApproveReject = ({
           onConfirm: () => {
             dispatch(hideAlert());
           },
-        }),
+        }) as any,
       );
       return;
     }
@@ -583,7 +583,7 @@ const SakshamOrderApproveReject = ({
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

@@ -169,7 +169,7 @@ const CCDistOrderCartModal: React.FC<CCDistOrderCartModalProps> = ({
             onSkip: () => {
               // Do nothing on cancel
             },
-          }),
+          }) as any,
         );
         return;
       }
@@ -316,7 +316,7 @@ const CCDistOrderCartModal: React.FC<CCDistOrderCartModalProps> = ({
         onSkip: () => {
           // Do nothing on cancel
         },
-      }),
+      }) as any,
     );
   };
 

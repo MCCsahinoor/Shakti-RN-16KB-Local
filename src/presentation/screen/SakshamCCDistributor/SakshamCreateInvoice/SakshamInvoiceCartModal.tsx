@@ -242,7 +242,7 @@ const SakshamInvoiceCartModal: React.FC<SakshamInvoiceCartModalProps> = ({
             onSkip: () => {
               dispatch(hideAlert());
             },
-          }),
+          }) as any,
         );
         return;
       }
@@ -295,7 +295,7 @@ const SakshamInvoiceCartModal: React.FC<SakshamInvoiceCartModalProps> = ({
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 
@@ -395,7 +395,7 @@ const SakshamInvoiceCartModal: React.FC<SakshamInvoiceCartModalProps> = ({
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

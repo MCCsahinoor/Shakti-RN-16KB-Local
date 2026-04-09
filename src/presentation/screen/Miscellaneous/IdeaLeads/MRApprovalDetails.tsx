@@ -367,7 +367,7 @@ const MRApprovalDetails: React.FC<MRApprovalDetailsProps> = ({ navigation, route
                 onSkip: () => {
                     dispatch(hideAlert());
                 },
-            }),
+            }) as any,
         );
     }
 

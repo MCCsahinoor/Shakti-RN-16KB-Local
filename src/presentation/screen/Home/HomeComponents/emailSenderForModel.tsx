@@ -125,7 +125,7 @@ const EmailSenderForModel: React.FC<EmailSenderForModelProps> = ({
                     onSkip: () => {
                         dispatch(hideAlert());
                     },
-                })
+                }) as any,
             );
         } catch (error: any) {
             CommonToastModel('error', error.message, 5000);

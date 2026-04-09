@@ -79,7 +79,7 @@ const CashWsOrderApprovalDetails = ({ navigation, route }: any) => {
                 iconName: "alert",
                 allowSkip: true,
                 onConfirm: () => submitAcceptReject(flag, order_id),
-            })
+            }) as any,
         );
     };
     const submitAcceptReject = async (

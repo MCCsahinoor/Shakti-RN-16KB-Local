@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { View, Text, TextInput, FlatList, TouchableOpacity, StyleSheet, Alert, ActivityIndicator } from 'react-native';
-import { Button, Card } from 'react-native-paper'; // or your preferred UI lib
 import CustomInnerPageHeader from '../../../components/Header/CustomInnerPageHeader';
 import CustomInputField from '../../../components/AllInputs/CustomInputField';
 import { Colors, Fonts } from '../../../theme/theme';
@@ -135,7 +134,7 @@ const TokenEncashment = ({ navigation }: any) => {
                 onSkip: () => {
                     dispatch(hideAlert());
                 },
-            }),
+            }) as any,
         );
     };
 

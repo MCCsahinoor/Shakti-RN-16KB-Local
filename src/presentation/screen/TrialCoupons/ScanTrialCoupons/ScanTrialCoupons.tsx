@@ -146,7 +146,7 @@ const ScanTrialCoupons = ({navigation}: any) => {
               onSkip: () => {
                 dispatch(hideAlert());
               },
-            }),
+            }) as any,
           );
         }
         const painterData = res.data?.[0];
@@ -232,7 +232,7 @@ const ScanTrialCoupons = ({navigation}: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

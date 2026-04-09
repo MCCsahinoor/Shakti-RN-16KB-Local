@@ -454,7 +454,7 @@ const FeedbackComponent: React.FC<any> = ({ navigation, route }) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

@@ -125,7 +125,7 @@ const GiftDeliveryAddress: React.FC<any> = ({ navigation }) => {
                 onSkip: () => {
                     dispatch(hideAlert());
                 },
-            }),
+            }) as any,
         );
     };
 

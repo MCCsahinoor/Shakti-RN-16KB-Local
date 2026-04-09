@@ -245,7 +245,7 @@ const SakshamStockReceiptDetails = ({route, navigation}: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

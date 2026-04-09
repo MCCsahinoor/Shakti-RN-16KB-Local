@@ -111,7 +111,7 @@ const TripDetailsEntry: React.FC<TripDetailsEntryProps> = ({ details, closeBooki
                 onSkip: () => {
                     dispatch(hideAlert());
                 },
-            }),
+            }) as any,
         );
     };
 

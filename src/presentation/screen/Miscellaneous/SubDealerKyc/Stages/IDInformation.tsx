@@ -728,7 +728,7 @@ const SubDealerIDInformation: React.FC<any> = ({ navigation }: any) => {
           handleDocument(currentId);
         },
         onSkip: () => dispatch(hideAlert()),
-      }),
+      }) as any,
     );
   };
 
@@ -747,7 +747,7 @@ const SubDealerIDInformation: React.FC<any> = ({ navigation }: any) => {
         iconName: 'alert',
         onConfirm: () => onFinalSubmit(),
         onSkip: () => dispatch(hideAlert()),
-      }),
+      }) as any,
     );
   };
 

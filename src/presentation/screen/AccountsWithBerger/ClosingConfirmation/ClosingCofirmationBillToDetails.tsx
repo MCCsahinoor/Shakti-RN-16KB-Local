@@ -215,7 +215,7 @@ const ClosingCofirmationBillToDetails = ({
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

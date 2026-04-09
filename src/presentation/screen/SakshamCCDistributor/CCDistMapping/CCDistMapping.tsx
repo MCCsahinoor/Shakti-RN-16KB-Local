@@ -157,7 +157,7 @@ const CCDistMapping = ({ navigation }: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 
@@ -206,7 +206,7 @@ const CCDistMapping = ({ navigation }: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 
@@ -266,7 +266,7 @@ const CCDistMapping = ({ navigation }: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

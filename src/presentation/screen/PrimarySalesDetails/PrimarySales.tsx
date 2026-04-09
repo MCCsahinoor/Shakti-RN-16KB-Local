@@ -76,9 +76,8 @@ const PrimarySales = ({navigation, route}: any) => {
   };
 
   const GetDashboardSales = async () => {
-    const filter =
-      store.getState().filter.dashboardSearch ??
-      getInitialDashboardSearchFilter();
+    const currentState = store().getState() as RootState;
+    const filter = currentState.filter.dashboardSearch ?? getInitialDashboardSearchFilter();
     try {
       setIsApiCallInProgress(true);
       const userDetails = await getUserDetailsUseCase.execute();

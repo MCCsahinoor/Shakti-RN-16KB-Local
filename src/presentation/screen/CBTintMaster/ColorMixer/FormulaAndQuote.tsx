@@ -180,7 +180,7 @@ const ColorMixerFormulaAndQuote: React.FC = ({ navigation }: any) => {
                 onSkip: () => {
                   dispatch(hideAlert());
                 },
-              }),
+              }) as any,
             );
           } else {
             setAccessModalVisible(true);

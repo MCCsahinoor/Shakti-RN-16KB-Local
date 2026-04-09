@@ -332,7 +332,7 @@ const CCDistDiscount = ({navigation}: {navigation: any}) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

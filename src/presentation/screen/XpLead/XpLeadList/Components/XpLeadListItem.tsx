@@ -43,7 +43,7 @@ const XpLeadListItem: React.FC<XpLeadListItemProps> = ({
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

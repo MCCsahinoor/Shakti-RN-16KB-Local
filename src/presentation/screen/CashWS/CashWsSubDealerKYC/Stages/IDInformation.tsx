@@ -518,7 +518,7 @@ const SubDealerKycIdInformation: React.FC<any> = ({
         iconName: 'alert',
         onConfirm: () => onReject(),
         onSkip: () => dispatch(hideAlert()),
-      }),
+      }) as any,
     );
   };
 
@@ -567,7 +567,7 @@ const SubDealerKycIdInformation: React.FC<any> = ({
         iconName: 'alert',
         onConfirm: () => onFinalSubmit(),
         onSkip: () => dispatch(hideAlert()),
-      }),
+      }) as any,
     );
   };
 
@@ -965,7 +965,7 @@ const SubDealerKycIdInformation: React.FC<any> = ({
           handleDocument(currentId);
         },
         onSkip: () => dispatch(hideAlert()),
-      }),
+      }) as any,
     );
   };
 

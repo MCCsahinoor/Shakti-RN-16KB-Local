@@ -80,7 +80,7 @@ const PainterApprovalList: React.FC<PainterPendingProps> = ({
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

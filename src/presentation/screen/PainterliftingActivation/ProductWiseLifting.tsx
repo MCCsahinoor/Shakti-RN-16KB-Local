@@ -210,7 +210,7 @@ const ProductWiseLifting: React.FC<{ navigation: any; route: any }> = ({ navigat
         iconName: 'alert',
         onConfirm: submitApprovalData,
         onSkip: () => dispatch(hideAlert()),
-      }),
+      }) as any,
     );
   };
 

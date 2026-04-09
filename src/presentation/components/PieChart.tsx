@@ -3,6 +3,7 @@ import {View, Text, StyleSheet, ScrollView} from 'react-native';
 import Svg, {
   G,
   Path,
+  Circle,
   Text as SvgText,
   Defs,
   LinearGradient,
@@ -32,12 +33,46 @@ const PurePieChart: React.FC<{data: PieItem[]}> = ({data}) => {
   }
 
   const total = data.reduce((sum, d) => sum + d.value, 0);
+  if (total <= 0) {
+    return (
+      <View style={styles.noDataContainer}>
+        <Text style={styles.noDataText}>No data available</Text>
+      </View>
+    );
+  }
+
+  const isSingleSlice = data.length === 1;
   let startAngle = -90; // Start from top (12 o'clock position)
 
   const createGradientId = (index: number) => `gradient-${index}`;
 
   const renderSlices = () =>
     data.map((slice, index) => {
+      if (isSingleSlice) {
+        return (
+          <React.Fragment key={index}>
+            <Circle
+              cx={CENTER_X}
+              cy={CENTER_Y}
+              r={PIE_RADIUS}
+              fill={slice.color}
+            />
+            <SvgText
+              x={CENTER_X}
+              y={CENTER_Y}
+              fill="#fff"
+              fontSize="14"
+              fontWeight="bold"
+              textAnchor="middle"
+              alignmentBaseline="middle"
+              stroke="#333"
+              strokeWidth="0.2">
+              100.0%
+            </SvgText>
+          </React.Fragment>
+        );
+      }
+
       const angle = (slice.value / total) * 360;
       const endAngle = startAngle + angle;
 
@@ -52,16 +87,6 @@ const PurePieChart: React.FC<{data: PieItem[]}> = ({data}) => {
 
       // Main slice path
       const path = `M${CENTER_X},${CENTER_Y} L${x1},${y1} A${PIE_RADIUS},${PIE_RADIUS} 0 ${largeArcFlag},1 ${x2},${y2} Z`;
-
-      // 3D side path (bottom edge) - corrected calculation
-      const sidePath = `M${x1},${y1} L${x1},${
-        y1 + DEPTH
-      } A${PIE_RADIUS},${PIE_RADIUS} 0 ${largeArcFlag},1 ${x2},${
-        y2 + DEPTH
-      } L${x2},${y2} Z`;
-
-      // Darker color for 3D effect
-      const darkerColor = getDarkerColor(slice.color, 0.4);
 
       const midAngle = startAngle + angle / 2;
       const labelX =

@@ -124,7 +124,7 @@ const DealerAcknowledgementModel: React.FC<DealerAcknowledgementModelProps> = ({
                 onSkip: () => {
                     dispatch(hideAlert());
                 },
-            }),
+            }) as any,
         );
     }
 

@@ -107,7 +107,7 @@ const SakshamUnservicedOrderDetails = ({navigation, route}: any) => {
               onConfirm: () => {
                 dispatch(hideAlert());
               },
-            }),
+            }) as any,
           );
           nop = Number(item.OrderNopStep);
         }
@@ -205,7 +205,7 @@ const SakshamUnservicedOrderDetails = ({navigation, route}: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 
@@ -307,7 +307,7 @@ const SakshamUnservicedOrderDetails = ({navigation, route}: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

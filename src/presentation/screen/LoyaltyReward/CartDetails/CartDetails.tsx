@@ -122,7 +122,7 @@ const CartDetails = ({
                     dispatch(removeFromCart(itemId));
                 },
                 onSkip: () => dispatch(hideAlert()),
-            }),
+            }) as any,
         );
     };
 
@@ -188,7 +188,7 @@ const CartDetails = ({
                     handleSubmitOrder();
                 },
                 onSkip: () => dispatch(hideAlert()),
-            }),
+            }) as any,
         );
     };
 
@@ -230,7 +230,7 @@ const CartDetails = ({
                                 screen: COMMON_APP_ROUTE_NAME.RedeemReward,
                             });
                         },
-                    }),
+                    }) as any,
                 );
             } else {
                 CommonToastModel('error', res.Msg, 5000);

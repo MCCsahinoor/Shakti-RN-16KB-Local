@@ -5,6 +5,7 @@ import {
   BackHandler,
   Alert,
   Appearance,
+  LogBox,
 } from 'react-native';
 import './global.css';
 import Routes from './src/presentation/routes';
@@ -38,6 +39,16 @@ class App extends Component {
   });
 
   componentDidMount() { 
+    LogBox.ignoreLogs([
+      'Mappls error setLogoGravity: Method not Provisioned',
+      'Mappls error setLogoGravity: Method not Provisioned',
+      'Mappls error enableTraffic: Method not Provisioned',
+      'Mappls error enableTrafficClosure: Method not Provisioned',
+      'Mappls error enableTrafficFreeFlow: Method not Provisioned',
+      'Mappls error enableTrafficNonFreeFlow: Method not Provisioned',
+      'Mappls error enableTrafficStopIcon: Method not Provisioned',
+    ]);
+
     Appearance.setColorScheme('light');
 
     // Set up back handler
@@ -75,7 +86,7 @@ class App extends Component {
 
   render() {
     return (
-      <GestureHandlerRootView style={{ flex: 1 }}>
+      // <GestureHandlerRootView style={{ flex: 1 }}>
       <SafeAreaView
         style={{ flex: 1, backgroundColor: Colors.full_white }}
         edges={['bottom', 'left', 'right']}>
@@ -106,7 +117,7 @@ class App extends Component {
         </ErrorBoundary>
 
       </SafeAreaView>
-      </GestureHandlerRootView>
+      // </GestureHandlerRootView>
     );
   }
 }

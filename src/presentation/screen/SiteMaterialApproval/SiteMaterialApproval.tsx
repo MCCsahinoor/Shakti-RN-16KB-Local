@@ -168,7 +168,7 @@ const SiteMaterialApproval = ({navigation}: any) => {
         onConfirm: () => {
           submitAcceptReject(action);
         },
-      }),
+      }) as any,
     );
   };
   const sortApprovalList = (data: GetSiteMappingDealerApprovalData[]) => {

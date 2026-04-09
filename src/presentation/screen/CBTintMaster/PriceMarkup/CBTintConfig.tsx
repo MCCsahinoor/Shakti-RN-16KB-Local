@@ -150,7 +150,7 @@ const CBTintConfig: React.FC<CBTintConfigProps> = ({ navigation }) => {
                                 onSkip: () => {
                                     dispatch(hideAlert());
                                 },
-                            }),
+                            }) as any,
                         );
                     } else {
                         getConfigDetails();
@@ -236,7 +236,7 @@ const CBTintConfig: React.FC<CBTintConfigProps> = ({ navigation }) => {
                 onSkip: () => {
                     dispatch(hideAlert());
                 },
-            }),
+            }) as any,
         );
     }
 

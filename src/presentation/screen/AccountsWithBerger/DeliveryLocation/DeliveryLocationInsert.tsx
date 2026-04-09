@@ -206,7 +206,7 @@ const DeliveryLocationInsert = ({
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 
@@ -520,7 +520,7 @@ const DeliveryLocationInsert = ({
       </KeyboardAwareScrollView>
       <CustomButton
         title="SUBMIT"
-        onPress={handleSubmit(onSubmit)}
+        onPress={handleSubmit(onSubmit as any)}
         isAPICall={isLoading}
         disabled={isLoading}
         radius={0}

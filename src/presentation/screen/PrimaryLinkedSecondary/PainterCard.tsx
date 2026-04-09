@@ -55,7 +55,7 @@ const PainterCard = ({
                   onSkip: () => {
                     dispatch(hideAlert());
                   },
-                }),
+                }) as any,
               );
         } else {
             CommonToastModel('error', 'Please enter 6 digit OTP', 3000);

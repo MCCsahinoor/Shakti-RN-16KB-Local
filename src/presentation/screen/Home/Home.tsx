@@ -201,7 +201,7 @@ const HomeScreen: React.FC = ({ navigation }: any) => {
     null,
   );
   const [isFooterVisible, setIsFooterVisible] = useState(true);
-  const scrollTimeout = useRef<NodeJS.Timeout | null>(null);
+  const scrollTimeout = useRef<any | null>(null);
   const footerAnimation = useRef(new Animated.Value(1)).current;
   const authRepository = new AuthRepository();
   const dailyInvoiceMailDetails = new DailyInvoiceMailDetails(authRepository);

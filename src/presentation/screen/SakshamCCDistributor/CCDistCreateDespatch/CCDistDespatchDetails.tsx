@@ -253,7 +253,7 @@ const CCDistDespatchDetails = ({
           onSkip: () => {
             dispatch(hideAlert());
           },
-        }),
+        }) as any,
       );
     } else {
       dispatch(
@@ -272,7 +272,7 @@ const CCDistDespatchDetails = ({
           onSkip: () => {
             dispatch(hideAlert());
           },
-        }),
+        }) as any,
       );
     }
   };

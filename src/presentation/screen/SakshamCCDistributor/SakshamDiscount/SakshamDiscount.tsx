@@ -101,7 +101,7 @@ const SakshamDiscount = ({ navigation }: { navigation: any }) => {
               navigation.navigate('DrawerStack', {
                 screen: COMMON_APP_ROUTE_NAME.HomeScreen,
               }),
-          }),
+          }) as any,
         );
       }
     } catch (error: any) {
@@ -361,7 +361,7 @@ const SakshamDiscount = ({ navigation }: { navigation: any }) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

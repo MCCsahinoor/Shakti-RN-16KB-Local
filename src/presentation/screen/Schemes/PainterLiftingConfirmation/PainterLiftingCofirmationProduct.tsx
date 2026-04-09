@@ -135,7 +135,7 @@ const PainterLiftingConfirmationProduct = ({ navigation, route }: any) => {
                 onSkip: () => {
                     dispatch(hideAlert());
                 },
-            })
+            }) as any,
         );
     };
 

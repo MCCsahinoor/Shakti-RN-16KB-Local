@@ -115,7 +115,7 @@ const UrbanSiteApproveReject: React.FC<UrbanSiteApproveRejectProps> = ({
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

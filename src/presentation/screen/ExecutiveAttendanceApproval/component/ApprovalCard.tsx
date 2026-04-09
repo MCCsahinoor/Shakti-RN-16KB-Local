@@ -90,7 +90,7 @@ const ApprovalCard: FC<IApprovalCardProps> = ({ data, onRefresh }) => {
                     onConfirm: () => {
                         submitAcceptReject('reject', data, reason);
                     },
-                }),
+                }) as any,
             );
         }
     }
@@ -113,7 +113,7 @@ const ApprovalCard: FC<IApprovalCardProps> = ({ data, onRefresh }) => {
                     onConfirm: () => {
                         submitAcceptReject('approve', data, reason);
                     },
-                }),
+                }) as any,
             );
         }
     }

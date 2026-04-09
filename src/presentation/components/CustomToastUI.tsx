@@ -178,9 +178,9 @@ const CustomToastUI: React.FC = () => {
   };
 
   return (
-    <SafeAreaView edges={['bottom']} style={styles.toastContainer}>
+    // <SafeAreaView edges={['bottom']} style={styles.toastContainer}>
       <Toast config={toastConfig} />
-    </SafeAreaView>
+    // </SafeAreaView>
   );
 };
 

@@ -47,7 +47,7 @@ const RPCPendingListCard: React.FC<RPCPendingListCardProps> = ({ item, navigatio
                 onConfirm: () => {
                     submitAcceptReject(flag, item);
                 },
-            }),
+            }) as any,
         );
     }
 

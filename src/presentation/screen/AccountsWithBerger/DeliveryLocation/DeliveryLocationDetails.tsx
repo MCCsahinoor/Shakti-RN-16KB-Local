@@ -81,7 +81,7 @@ const DeliveryLocationDetails = ({
         onConfirm: () => {
           DeleteBillTo(ddl_id);
         },
-      }),
+      }) as any,
     );
   };
 

@@ -78,7 +78,7 @@ const RewardHistory = ({
                     ShareOrderDetails();
                 },
                 onSkip: () => dispatch(hideAlert()),
-            }),
+            }) as any,
         );
     };
 

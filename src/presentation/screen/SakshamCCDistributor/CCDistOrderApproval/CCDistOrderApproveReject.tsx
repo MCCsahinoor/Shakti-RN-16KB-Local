@@ -163,7 +163,7 @@ const CCDistOrderApproveReject = ({
           onSkip: () => {
             dispatch(hideAlert());
           },
-        }),
+        }) as any,
       );
     } else {
       item.od_nop_dist = nopValue;
@@ -273,7 +273,7 @@ const CCDistOrderApproveReject = ({
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

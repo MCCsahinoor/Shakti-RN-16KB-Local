@@ -155,7 +155,7 @@ const ComplaintDetails = ({
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

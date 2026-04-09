@@ -127,8 +127,7 @@ const ComplaintDetailsItem: React.FC<ComplaintDetailsItemProps> = ({
                       isReadOnly ? (rating: number) => { } : handleRatingChange
                     }
                     maxStars={5}
-                    starSize={20}
-                    enableHalfStar={false}
+                    starSize={20} 
                     enableSwiping={!isReadOnly}
                     style={styles.rating}
                     starStyle={styles.starStyle}

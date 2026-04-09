@@ -231,7 +231,7 @@ const CCDistOrderSkuList = ({navigation, route}: CCDistOrderSkuListProps) => {
             onSkip: () => {
               dispatch(hideAlert());
             },
-          }),
+          }) as any,
         );
         return;
       }

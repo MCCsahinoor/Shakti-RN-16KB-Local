@@ -263,7 +263,7 @@ const ContractorTerm = ({navigation, route}: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 

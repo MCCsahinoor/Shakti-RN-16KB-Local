@@ -73,7 +73,7 @@ const ChangePassword = ({ navigation }: any) => {
         onSkip: () => {
           dispatch(hideAlert());
         },
-      }),
+      }) as any,
     );
   };
 
